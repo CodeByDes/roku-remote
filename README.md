@@ -48,15 +48,13 @@ A polished, feature-rich remote control application for Roku streaming devices �
 
 ## 📸 Screenshots
 
-> *Screenshots coming soon — the app speaks for itself.*
-
 | Dark Theme | Compact Mode |
 |------------|-------------|
-| *Main window with dark theme* | *Floating mini remote* |
+| [<img src="https://i.imgur.com/yYLeFpM.png" width="300">](https://i.imgur.com/yYLeFpM.png) | [<img src="https://i.imgur.com/qQObj03.png" width="300">](https://i.imgur.com/qQObj03.png) |
 
 | App Browser | Macro Editor |
 |-------------|-------------|
-| *Installed channels list* | *Command sequence builder* |
+| [<img src="https://i.imgur.com/lh2IwFY.png" width="300">](https://i.imgur.com/lh2IwFY.png) | [<img src="https://i.imgur.com/yNL3ndk.png" width="300">](https://i.imgur.com/yNL3ndk.png) |
 
 ---
 
