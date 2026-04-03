@@ -1,0 +1,6 @@
+# Roku Remote — Dependencies
+# Install with: pip install -r requirements.txt
+
+python-roku>=0.11.0
+PyQt5>=5.15.0
+requests>=2.28.0
